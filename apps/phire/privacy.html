@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="刷相册（Phire）隐私政策：相册内容纯本地处理，不收集或上传任何个人数据。Phire Privacy Policy.">
+  <title>刷相册 · Phire — 隐私政策 / Privacy Policy</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="icon.png">
+</head>
+<body><main>
+  <header><img src="icon.png" alt="" width="80" height="80"><div><h1>刷相册 · <span lang="en">Phire</span></h1><p>隐私政策 / <span lang="en">Privacy Policy</span></p></div></header>
+  <nav aria-label="页面导航"><a href="index.html">技术支持 / <span lang="en">Support</span></a><a href="#chinese">中文</a><a href="#english" lang="en">English</a></nav>
+  <p class="meta">生效日期：2026 年 12 月 7 日 · <span lang="en">Effective: December 7, 2026</span></p>
+
+  <section id="chinese" lang="zh-Hans">
+    <h2>您的隐私与刷相册</h2>
+    <p>本政策适用于王迪远开发的 iPhone 应用「刷相册」（英文名称：<span lang="en">Phire</span>，App Store 商店名称：「刷相册-滑掉杂乱照片与视频」/ <span lang="en">Phire - Swipe Photo Cleaner</span>，Bundle ID：<code>com.photo.remember</code>）以及本应用的技术支持与隐私政策页面。</p>
+    <p><strong>核心原则：</strong>刷相册是一款纯设备端运行的相册整理与清理工具。我们不设立账户系统，不运营任何开发者后端服务器，不收集、上传、存储、出售或共享您的照片、视频、个人身份信息或使用行为数据，也不接入任何第三方广告、统计分析、崩溃上报或跨应用追踪 SDK。</p>
+
+    <h3>相册访问与删除机制</h3>
+    <p>仅在您授予系统「照片」访问权限（完全访问或所选照片有限访问）后，应用才会通过 iOS 原生 <code>PhotoKit</code> 框架在您的设备本地读取和展示照片、实况照片（Live Photo）、视频、相簿列表及媒体文件内嵌元数据（包括拍摄时间、分辨率、文件体积、相机曝光 EXIF 参数及拍摄坐标），用于微批次抽卡回顾、「回到那天」同日网格浏览与清理统计。</p>
+    <p>应用对照片主色调的提取（用于自适应弥散背景与上滑删除随图变色烟花动效）完全在本机内存中实时完成，不生成持久化生物特征或图像指纹，也不向任何外部服务传输图像内容。</p>
+    <p>当您上滑删除照片或视频时，所选项目首先仅暂存在本机内存的「待删列表」中，不会立即修改系统图库；只有当您在待删确认面板点击确认，并在随后弹出的 iOS 系统原生删除确认弹窗中批准后，系统才会将所选项目移入系统「照片」应用的「最近删除」相簿（依 iOS 系统规则通常保留 30 天，期间您可随时在系统「照片」中恢复）。您可随时前往系统「设置 → 隐私与安全性 → 照片」更改访问范围或撤回权限。</p>
+
+    <h3>Apple 系统服务（iCloud 照片、地点解析与地图）</h3>
+    <p>应用自身不连接任何开发者或第三方服务器，但以下系统级功能在必要时会由 iOS 直接调用 Apple 官方服务：</p>
+    <ul>
+      <li><strong>iCloud 照片按需加载：</strong>若您开启了系统「iCloud 照片」且某张照片或视频原片尚未保存在本机，iOS <code>PhotoKit</code> 在您预览或导出分享该媒体时，会通过您的 Apple 账户从 Apple iCloud 按需下载内容。</li>
+      <li><strong>照片拍摄地点显示与地图预览：</strong>本应用<strong>不请求设备实时定位权限（GPS）</strong>，不会获取您当前所在的位置。仅当某张照片或视频本身内嵌了拍摄地理坐标时，应用为展示城市/区县名称或在「媒体详情」中渲染拍摄地点小地图，会调用 iOS 原生的逆地理编码接口（<code>CLGeocoder</code>，在设备端将坐标约化至约 0.01° 网格后查询，且地点名称仅在当次运行内存中临时缓存）与 <code>MapKit</code> 地图组件。</li>
+    </ul>
+    <p>上述请求由您的设备直接与 Apple 系统服务通信，受 <a href="https://www.apple.com/legal/privacy/">Apple 隐私政策</a>约束；开发者不会接收、中转、记录或保存任何媒体内容、地理坐标或地点信息。</p>
+
+    <h3>本机存储、动作感应与系统分享</h3>
+    <p>应用使用系统本地存储（<code>UserDefaults</code>）在您的设备上保存累计释放空间、已清理照片与视频数量、最近清理会话摘要、已回顾项目的本机相册标识符（用于避免重复抽取）、每组回顾数量（30 / 60 / 90）以及删除烟花与触感偏好。这些数据仅保留在您的设备应用沙盒内（可能依您的 iOS 系统设置随整机备份），从不上传。您可以在「清理统计」页面随时重置已回顾标记与手势引导，卸载应用将一并移除本机沙盒数据。</p>
+    <p>首页扇形卡堆使用 <code>Core Motion</code> 读取设备倾斜角度以驱动物理视差动画，传感器数据仅在本机内存中实时计算，不记录、不上传；开启系统「减弱动态效果」后会自动停止读取。应用不访问相机、麦克风、通讯录、实时定位或健康记录。</p>
+    <p>当您在媒体详情页主动点击分享时，所选照片或视频仅通过 iOS 系统原生分享面板（<code>UIActivityViewController</code>）直接交给您选定的目标应用或联系人，开发者不会收到任何分享内容。</p>
+
+    <h3>本网站说明</h3>
+    <p>本隐私政策与技术支持网站托管于 GitHub Pages。GitHub 可能出于安全与运维目的记录访问者的 IP 地址，详见 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明</a>。本页面未添加广告、第三方分析脚本或 Cookie。</p>
+
+    <h3>技术支持邮件、儿童隐私与政策更新</h3>
+    <p>当您主动发送电子邮件联系我们时，我们会收到您提供的邮箱地址、正文及自愿附带的截图或说明，仅用于回复咨询与排查故障，不用于广告营销或出售，并仅在处理请求及履行适用义务所需期间保留；您可随时发信至下方邮箱请求删除相关往来邮件。请勿在邮件中发送私人敏感照片或隐私信息。</p>
+    <p>本应用不收集包括儿童在内的任何用户的个人信息。如果应用未来改变数据处理方式，我们会同步更新本页面、生效日期以及 App Store 隐私说明。</p>
+
+    <h3>联系我们</h3>
+    <p>开发者：王迪远（Diyuan Wang）<br>隐私与技术支持：<a class="contact" href="mailto:wdyrix@gmail.com?subject=%E5%88%B7%E7%9B%B8%E5%86%8C%20%E9%9A%90%E7%A7%81%E5%92%A8%E8%AF%A2">wdyrix@gmail.com</a></p>
+  </section>
+
+  <section id="english" lang="en">
+    <h2>Your privacy in Phire</h2>
+    <p>This policy applies to Phire (Chinese name: 刷相册; App Store titles: <em>Phire - Swipe Photo Cleaner</em> / 刷相册-滑掉杂乱照片与视频; bundle ID: <code>com.photo.remember</code>), an iPhone application developed by Diyuan Wang, as well as its support and privacy web pages.</p>
+    <p><strong>Core principle:</strong> Phire is an on-device photo and video decluttering utility. It has no user accounts, no developer-operated servers, no advertisements, and no third-party analytics, crash-reporting, or tracking SDKs. We do not collect, upload, store, sell, or share your photos, videos, personal identifiers, or usage activity.</p>
+
+    <h3>Photo library access and deletion</h3>
+    <p>Only after you grant iOS Photo Library permission (Full Access or Limited Access), Phire uses Apple's native <code>PhotoKit</code> framework on your device to display your photos, Live Photos, videos, albums, and embedded media metadata (such as capture date, resolution, file size, camera EXIF parameters, and embedded capture coordinates) for micro-batch card review, the "Back to That Day" same-day grid, and cleanup statistics.</p>
+    <p>Color sampling used for ambient backgrounds and color-matched deletion fireworks runs strictly in volatile memory on your device. No image content, thumbnails, or visual fingerprints are stored externally or transmitted anywhere.</p>
+    <p>Swiping up stages an item in an in-memory pending list on your device without immediately modifying your library. Items are moved to the iOS Photos "Recently Deleted" album only after you review the pending sheet and confirm Apple's native system deletion prompt (where iOS retains them for roughly 30 days so you can recover them in the Apple Photos app). You can change or revoke Photo Library access anytime in iOS Settings → Privacy &amp; Security → Photos.</p>
+
+    <h3>Apple system services (iCloud Photos, place names, and maps)</h3>
+    <p>Phire does not connect to any developer or third-party servers. Certain system features rely directly on Apple operating-system services when needed:</p>
+    <ul>
+      <li><strong>iCloud Photos on-demand loading:</strong> If you use iCloud Photos and an original photo or video is not yet stored locally on your iPhone, iOS <code>PhotoKit</code> may download it from your iCloud account through Apple when you preview or share it.</li>
+      <li><strong>Embedded capture location display and map preview:</strong> Phire <strong>never requests device GPS or Location Services permission</strong> and never accesses your current location. Only when a photo or video already contains embedded capture coordinates, Phire uses Apple's native <code>CLGeocoder</code> (rounding coordinates on-device to an approximate 0.01° grid and caching resolved city/district labels only in temporary memory during the session) and <code>MapKit</code> to show where the item was taken.</li>
+    </ul>
+    <p>These system requests go directly between iOS and Apple under the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>. The developer never receives, logs, or stores your media, coordinates, or location labels.</p>
+
+    <h3>On-device storage, motion, and sharing</h3>
+    <p>Phire stores cumulative freed storage space, deleted photo and video counts, recent cleanup session summaries, local PhotoKit asset identifiers of reviewed items (to avoid repeating items you already reviewed), batch size preferences (30 / 60 / 90), and firework/haptic settings locally on your device via <code>UserDefaults</code> (which iOS may include in your device backups according to your system settings). You can reset your reviewed history and gesture hints anytime in the Cleanup Stats screen, and uninstalling the app removes its local app container.</p>
+    <p>The home card stack uses <code>Core Motion</code> device tilt data solely in memory to drive parallax card physics without recording or uploading sensor data; sensor updates pause automatically when Reduce Motion is enabled. Phire does not access your camera, microphone, contacts, live location, or health records.</p>
+    <p>When you choose to share a photo or video from the details view, it is passed solely to the destination you select in the native iOS share sheet (<code>UIActivityViewController</code>). The developer never receives shared items.</p>
+
+    <h3>This website</h3>
+    <p>These support and privacy pages are hosted on GitHub Pages. GitHub may log visitor IP addresses for security purposes; see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. These pages add no advertisements, analytics scripts, or cookies.</p>
+
+    <h3>Support correspondence, children, and changes</h3>
+    <p>If you email support, the developer receives your email address, message, and any voluntary attachments solely to reply and troubleshoot issues—never for advertising or sale—and retains correspondence only as long as needed to handle your request or meet applicable obligations. You may request deletion of your emails at the address below. Please do not send private or sensitive personal photos.</p>
+    <p>Phire does not knowingly collect personal information from children or any other users. If our data practices change in the future, we will update this policy, its effective date, and our App Store privacy details.</p>
+
+    <h3>Contact</h3>
+    <p>Developer: Diyuan Wang (王迪远)<br>Privacy and support: <a class="contact" href="mailto:wdyrix@gmail.com?subject=Phire%20Privacy">wdyrix@gmail.com</a></p>
+  </section>
+
+  <footer>© 2026 王迪远 (Diyuan Wang) · <a href="index.html">技术支持 / <span lang="en">Support</span></a> · <a href="../../">所有应用 / <span lang="en">All apps</span></a></footer>
+</main></body>
+</html>
