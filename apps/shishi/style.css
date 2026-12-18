@@ -1,0 +1,8 @@
+:root{color-scheme:light dark;--paper:#faf8f0;--ink:#23392c;--pine:#235d41;--clay:#a34028;--line:#dcded2}
+@media(prefers-color-scheme:dark){:root{--paper:#18251d;--ink:#f5f1e4;--pine:#a8d7b3;--clay:#ffae89;--line:#3e5142}}
+body{margin:0 auto;max-width:42rem;padding:2.5rem 1.4rem;background:var(--paper);color:var(--ink);font:1.03rem/1.85 -apple-system,BlinkMacSystemFont,sans-serif}
+nav,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--line);padding-bottom:1rem}
+nav strong{font:700 1.65rem "Songti SC",serif;letter-spacing:.16em;color:var(--clay)}
+h1,h2{font-family:"Songti SC",serif;line-height:1.4;color:var(--pine);margin:1.6em 0 .5em}
+h1{font-size:clamp(1.9rem,6vw,2.6rem)}h2{font-size:1.35rem}
+p{margin:.55rem 0}a{color:var(--pine);text-underline-offset:.24em}footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);border-bottom:none;font-size:.88rem}

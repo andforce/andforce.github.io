@@ -6,6 +6,8 @@
 
 | 页面 | 路径 |
 | --- | --- |
+| 食季隐私政策 | `/apps/shishi/privacy.html` |
+| 食季技术支持 | `/apps/shishi/` |
 | 政策目录首页 | `/` |
 | 刷相册（Phire）隐私政策（中英文） | `/apps/phire/privacy.html` |
 | 刷相册（Phire）技术支持（中英文） | `/apps/phire/` |
